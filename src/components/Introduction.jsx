@@ -38,7 +38,7 @@ const Introduction = () => {
               {/* Badge */}
               <div className="inline-flex items-center gap-2 bg-yellow-400 text-blue-900 px-4 py-1.5 sm:px-5 sm:py-2 rounded-full font-bold text-xs sm:text-sm mb-3 sm:mb-4 shadow-lg">
                 <span className="text-sm sm:text-base">⭐</span>
-                <span>3+ Years Experience</span>
+                <span>4+ Years Teaching Experience</span>
               </div>
 
               {/* Title */}

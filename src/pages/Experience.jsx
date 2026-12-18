@@ -99,7 +99,7 @@ const Experience = () => {
             </div>
           </div>
           <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-6 text-center border-2 border-green-200 hover:scale-105 transition-transform duration-300">
-            <div className="text-4xl font-bold text-green-600 mb-2">2+</div>
+            <div className="text-4xl font-bold text-green-600 mb-2">4+</div>
             <div className="text-sm text-gray-600 font-semibold">
               Years Teaching
             </div>

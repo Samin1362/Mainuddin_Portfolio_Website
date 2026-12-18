@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import image1 from "../assets/images/gallery/1.jpeg";
 import image2 from "../assets/images/gallery/2.jpeg";
 import image3 from "../assets/images/gallery/3.jpeg";
+import clipping from "../assets/images/newspaper/purbodesh-2026-11-28.jpeg";
 import logo from "../assets/logo.png";
 
 const Newspaper = () => {
@@ -42,6 +43,58 @@ const Newspaper = () => {
           <p className="text-center text-gray-400 text-xs italic">
             Excellence in Martial Arts • Est. 2025
           </p>
+        </div>
+      </div>
+
+      {/* In The Press */}
+      <div className="px-4 pt-4">
+        <div className="mb-3">
+          <h2
+            className="text-xl font-bold text-gray-900 mb-1 pb-2 border-b-2 border-red-600"
+            style={{ fontFamily: "Georgia, serif" }}
+          >
+            IN THE PRESS
+          </h2>
+          <p className="text-xs text-gray-500 italic mt-1">
+            As reported in the national press
+          </p>
+        </div>
+
+        <div className="rounded-lg border-2 border-gray-300 bg-gray-50 overflow-hidden shadow-lg">
+          <div className="flex items-center justify-between gap-2 bg-gray-900 px-3 py-2">
+            <span className="text-[11px] font-bold uppercase tracking-wide text-white">
+              📰 Dainik Purbodesh
+            </span>
+            <span className="text-[10px] font-semibold text-gray-300">
+              28 November 2026
+            </span>
+          </div>
+
+          <div className="bg-white p-3">
+            <img
+              src={clipping}
+              alt="Dainik Purbodesh newspaper report on Md. Mainuddin Kabir qualifying for the 14th World Karate Championship in Japan"
+              className="mx-auto max-h-[420px] w-auto object-contain rounded border border-gray-200"
+              loading="lazy"
+            />
+          </div>
+
+          <div className="border-t border-gray-300 bg-gray-50 px-3 py-3">
+            <h3
+              className="text-sm font-bold text-gray-900 mb-1 leading-snug"
+              style={{ fontFamily: "Georgia, serif" }}
+            >
+              Hathazari's Mainuddin to Fight at the World Karate Championship
+              in Japan
+            </h3>
+            <p className="text-xs text-gray-600 leading-relaxed">
+              Reported as the only Bangladeshi to place 5th at the 13th All
+              Asia Full Contact Karate Championship 2026 in Dhaka — held
+              on 21 November with 44 competitors from 11 countries across Asia
+              and the Middle East — earning qualification for the World
+              Championship in Japan in October 2027.
+            </p>
+          </div>
         </div>
       </div>
 

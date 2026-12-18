@@ -236,7 +236,7 @@ const Skills = () => {
               </div>
             </div>
             <div className="space-y-2">
-              <div className="text-5xl font-bold">2+</div>
+              <div className="text-5xl font-bold">6+</div>
               <div className="text-blue-100 text-sm font-semibold uppercase tracking-wide">
                 Years Refined
               </div>

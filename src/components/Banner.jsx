@@ -31,7 +31,7 @@ const Banner = () => {
       subtitle: "Dedication • Honor • Excellence",
       description:
         "Transform your life through the path of Kyokushin Karate and achieve greatness",
-      badge: "2+ Years Experience",
+      badge: "6+ Years Training",
       icon: "🏆",
     },
   ];
