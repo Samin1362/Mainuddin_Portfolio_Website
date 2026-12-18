@@ -19,6 +19,21 @@ const Accomplishments = () => {
     },
     {
       id: 2,
+      title: "5th Place",
+      subtitle: "13th All Asia Full Contact Karate Championship",
+      year: "2026",
+      icon: "🏅",
+      badge: "Asia Level",
+      description:
+        "Placed 5th against Asia's leading full-contact competitors — the highest international result of the journey so far, earned through relentless conditioning, composure under pressure, and fighting spirit.",
+      color: "from-red-600 to-red-700",
+      bgColor: "from-red-50 to-red-100",
+      borderColor: "border-red-400",
+      featured: true,
+      type: "Championship",
+    },
+    {
+      id: 3,
       title: "1st Runner-up",
       subtitle: "10th Young Lion Karate Tournament",
       year: "2025",
@@ -29,11 +44,26 @@ const Accomplishments = () => {
       color: "from-blue-600 to-blue-700",
       bgColor: "from-blue-50 to-blue-100",
       borderColor: "border-blue-400",
-      featured: true,
+      featured: false,
       type: "Tournament",
     },
     {
-      id: 3,
+      id: 4,
+      title: "3rd Runner-up",
+      subtitle: "12th All Bangladesh Karate Tournament",
+      year: "2024",
+      icon: "🥉",
+      badge: "Bronze Medal",
+      description:
+        "Placed among the top competitors at the 12th edition of the country's leading full-contact championship, showing sharpened technique and tactical maturity against seasoned opponents.",
+      color: "from-orange-600 to-orange-700",
+      bgColor: "from-orange-50 to-orange-100",
+      borderColor: "border-orange-400",
+      featured: false,
+      type: "Tournament",
+    },
+    {
+      id: 5,
       title: "Best in Kata Award",
       subtitle: "Excellence in Form Performance",
       year: "2024",
@@ -48,22 +78,22 @@ const Accomplishments = () => {
       type: "Award",
     },
     {
-      id: 4,
+      id: 6,
       title: "3rd Runner-up",
-      subtitle: "All Bangladesh Karate Tournament",
-      year: "2022",
+      subtitle: "11th All Bangladesh Karate Tournament",
+      year: "2023",
       icon: "🥉",
       badge: "Bronze Medal",
       description:
         "Achieved top placement in one of the country's leading martial arts competitions, exhibiting consistency, determination, and sportsmanship against experienced practitioners.",
-      color: "from-orange-600 to-orange-700",
-      bgColor: "from-orange-50 to-orange-100",
-      borderColor: "border-orange-400",
+      color: "from-amber-600 to-amber-700",
+      bgColor: "from-amber-50 to-amber-100",
+      borderColor: "border-amber-400",
       featured: false,
       type: "Tournament",
     },
     {
-      id: 5,
+      id: 7,
       title: "Student of the Year",
       subtitle: "Outstanding Progress & Leadership",
       year: "2023",
@@ -78,7 +108,7 @@ const Accomplishments = () => {
       type: "Award",
     },
     {
-      id: 6,
+      id: 8,
       title: "Best in Kata Award",
       subtitle: "Technical Mastery & Artistic Expression",
       year: "2022",
@@ -96,35 +126,35 @@ const Accomplishments = () => {
 
   const stats = [
     {
-      value: "6",
-      label: "Major Achievements",
+      value: "8",
+      label: "Major Awards",
       icon: "🏆",
       gradient: "from-blue-500 to-blue-600",
     },
     {
-      value: "1st",
-      label: "Dan Black Belt",
-      icon: "🥋",
-      gradient: "from-gray-700 to-gray-900",
-    },
-    {
-      value: "3",
-      label: "Tournament Medals",
-      icon: "🥇",
+      value: "6+",
+      label: "Years Training",
+      icon: "⏱️",
       gradient: "from-yellow-500 to-yellow-600",
     },
     {
-      value: "3",
-      label: "Special Awards",
-      icon: "⭐",
-      gradient: "from-purple-500 to-purple-600",
+      value: "4+",
+      label: "Years Teaching",
+      icon: "🥋",
+      gradient: "from-green-500 to-green-600",
+    },
+    {
+      value: "1st",
+      label: "Dan Black Belt",
+      icon: "🏴",
+      gradient: "from-gray-700 to-gray-900",
     },
   ];
 
   const categories = [
-    { name: "Tournaments", count: 2, icon: "🥊", color: "text-blue-600" },
+    { name: "Tournaments", count: 3, icon: "🥊", color: "text-blue-600" },
+    { name: "International", count: 2, icon: "🌏", color: "text-red-600" },
     { name: "Awards", count: 3, icon: "🏅", color: "text-yellow-600" },
-    { name: "Certifications", count: 1, icon: "🥋", color: "text-gray-800" },
   ];
 
   return (
@@ -164,6 +194,59 @@ const Accomplishments = () => {
 
       {/* Main Content */}
       <section className="max-w-7xl mx-auto px-4 py-16">
+        {/* Featured — Selected for the World Championship */}
+        <div className="relative mb-16 overflow-hidden rounded-3xl border-4 border-red-800 bg-gradient-to-br from-red-600 via-red-700 to-orange-600 shadow-2xl">
+          <div className="absolute inset-0 opacity-10">
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_30%,rgba(255,255,255,0.45),transparent_55%)]"></div>
+          </div>
+          <div className="absolute -top-8 -right-6 select-none pointer-events-none text-[9rem] opacity-20 leading-none">
+            🗾
+          </div>
+
+          <div className="relative px-6 py-10 md:px-12 md:py-14 text-center">
+            <div className="inline-flex items-center gap-3 rounded-full bg-yellow-400 px-5 py-2 text-sm font-extrabold uppercase tracking-wide text-red-900 shadow-lg animate-pulse">
+              <span className="text-xl">🇯🇵</span>
+              <span>Selected · Japan 2027</span>
+            </div>
+
+            <h2 className="mt-5 text-3xl font-bold leading-tight text-white md:text-5xl">
+              14th World Karate Championship
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-base text-red-100 md:text-lg">
+              Selected to represent Bangladesh at the 14th World Karate
+              Championship in Japan — the highest stage in Kyokushin
+              full-contact competition.
+            </p>
+
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-3 md:gap-4">
+              <div className="rounded-xl border border-white/30 bg-white/15 px-5 py-3 backdrop-blur-sm">
+                <div className="text-xl font-bold text-white md:text-2xl">
+                  2027
+                </div>
+                <div className="text-[11px] font-semibold uppercase tracking-wide text-red-100">
+                  Championship Year
+                </div>
+              </div>
+              <div className="rounded-xl border border-white/30 bg-white/15 px-5 py-3 backdrop-blur-sm">
+                <div className="text-xl font-bold text-white md:text-2xl">
+                  Japan
+                </div>
+                <div className="text-[11px] font-semibold uppercase tracking-wide text-red-100">
+                  Host Nation
+                </div>
+              </div>
+              <div className="rounded-xl border border-white/30 bg-white/15 px-5 py-3 backdrop-blur-sm">
+                <div className="text-xl font-bold text-white md:text-2xl">
+                  World
+                </div>
+                <div className="text-[11px] font-semibold uppercase tracking-wide text-red-100">
+                  Competition Level
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* Stats Overview */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
           {stats.map((stat, index) => (

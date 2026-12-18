@@ -27,6 +27,13 @@ const About = () => {
       featured: true,
     },
     {
+      icon: "🏅",
+      title: "5th Place",
+      description: "13th All Asia Full Contact Karate Championship",
+      year: "2026",
+      featured: false,
+    },
+    {
       icon: "🥈",
       title: "1st Runner Up",
       description: "10th Young Lion Karate Tournament",
@@ -34,17 +41,24 @@ const About = () => {
       featured: false,
     },
     {
+      icon: "🥉",
+      title: "3rd Runner Up",
+      description: "12th All Bangladesh Karate Tournament",
+      year: "2024",
+      featured: false,
+    },
+    {
       icon: "🏆",
       title: "Best in Kata Award",
-      description: "Outstanding performance in traditional forms",
-      year: "2022",
+      description: "Excellence in traditional form performance",
+      year: "2024",
       featured: false,
     },
     {
       icon: "🥉",
       title: "3rd Runner Up",
-      description: "All Bangladesh Karate Tournament",
-      year: "2022",
+      description: "11th All Bangladesh Karate Tournament",
+      year: "2023",
       featured: false,
     },
     {
@@ -52,6 +66,13 @@ const About = () => {
       title: "Student of the Year",
       description: "Recognition for exceptional dedication and progress",
       year: "2023",
+      featured: false,
+    },
+    {
+      icon: "🏆",
+      title: "Best in Kata Award",
+      description: "Outstanding performance in traditional forms",
+      year: "2022",
       featured: false,
     },
   ];
@@ -346,6 +367,25 @@ const About = () => {
               </div>
             </div>
 
+            {/* Featured — Selected for World Championship */}
+            <div className="relative bg-linear-to-br from-red-600 via-red-700 to-orange-600 rounded-2xl sm:rounded-3xl p-5 sm:p-7 shadow-xl sm:shadow-2xl border-2 sm:border-4 border-red-800 overflow-hidden transform hover:scale-105 transition-all duration-300">
+              <div className="absolute -top-5 -right-4 text-7xl sm:text-8xl opacity-20 select-none pointer-events-none">
+                🗾
+              </div>
+              <div className="relative text-center">
+                <span className="inline-flex items-center gap-2 bg-yellow-400 text-red-900 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-extrabold uppercase tracking-wide shadow-md mb-3">
+                  <span className="text-sm sm:text-base">🇯🇵</span>
+                  <span>Selected · Japan 2027</span>
+                </span>
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-2 leading-tight">
+                  14th World Karate Championship
+                </h3>
+                <p className="text-red-100 text-sm sm:text-base">
+                  Selected to represent Bangladesh on the world stage
+                </p>
+              </div>
+            </div>
+
             {/* Other Achievements Grid */}
             <div className="grid gap-3 sm:gap-4">
               {achievements.slice(1).map((achievement, index) => (
@@ -379,13 +419,13 @@ const About = () => {
             </div>
 
             {/* Stats Section */}
-            <div className="grid grid-cols-3 gap-2 sm:gap-3 md:gap-4 pt-4 sm:pt-6">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 md:gap-4 pt-4 sm:pt-6">
               <div
                 ref={(el) => (statsCardsRef.current[0] = el)}
                 className="bg-linear-to-br from-blue-50 to-blue-100 rounded-lg sm:rounded-xl p-3 sm:p-4 text-center border-2 border-blue-200"
               >
                 <div className="text-2xl sm:text-3xl font-bold text-blue-600 mb-0.5 sm:mb-1">
-                  5+
+                  8
                 </div>
                 <div className="text-[10px] sm:text-xs text-gray-600 font-semibold">
                   Major Awards
@@ -396,7 +436,7 @@ const About = () => {
                 className="bg-linear-to-br from-yellow-50 to-yellow-100 rounded-lg sm:rounded-xl p-3 sm:p-4 text-center border-2 border-yellow-200"
               >
                 <div className="text-2xl sm:text-3xl font-bold text-yellow-600 mb-0.5 sm:mb-1">
-                  3+
+                  6+
                 </div>
                 <div className="text-[10px] sm:text-xs text-gray-600 font-semibold">
                   Years Training
@@ -404,6 +444,17 @@ const About = () => {
               </div>
               <div
                 ref={(el) => (statsCardsRef.current[2] = el)}
+                className="bg-linear-to-br from-green-50 to-green-100 rounded-lg sm:rounded-xl p-3 sm:p-4 text-center border-2 border-green-200"
+              >
+                <div className="text-2xl sm:text-3xl font-bold text-green-600 mb-0.5 sm:mb-1">
+                  4+
+                </div>
+                <div className="text-[10px] sm:text-xs text-gray-600 font-semibold">
+                  Years Teaching
+                </div>
+              </div>
+              <div
+                ref={(el) => (statsCardsRef.current[3] = el)}
                 className="bg-linear-to-br from-purple-50 to-purple-100 rounded-lg sm:rounded-xl p-3 sm:p-4 text-center border-2 border-purple-200"
               >
                 <div className="text-2xl sm:text-3xl font-bold text-purple-600 mb-0.5 sm:mb-1">

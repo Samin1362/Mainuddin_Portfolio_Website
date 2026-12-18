@@ -5,8 +5,8 @@ const Gallery = () => {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [currentImage, setCurrentImage] = useState(null);
 
-  // Generate array of image paths (1-56)
-  const images = Array.from({ length: 56 }, (_, i) => ({
+  // Generate array of image paths (1-137)
+  const images = Array.from({ length: 137 }, (_, i) => ({
     id: i + 1,
     src: new URL(`../assets/images/gallery/${i + 1}.jpeg`, import.meta.url)
       .href,

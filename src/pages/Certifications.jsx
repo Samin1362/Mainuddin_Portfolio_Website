@@ -88,7 +88,7 @@ const Certifications = () => {
       gradient: "from-blue-500 to-blue-600",
     },
     {
-      value: "4",
+      value: "6+",
       label: "Years Training",
       icon: "⏱️",
       gradient: "from-purple-500 to-purple-600",
